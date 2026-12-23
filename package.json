@@ -20,19 +20,19 @@
     "pw:ui": "pnpm exec playwright test --ui"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.8",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
-    "sharp": "^0.35.5",
+    "astro": "^7.5.3",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.11",
-    "prettier": "^3.10.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3"
   },
   "packageManager": "pnpm@11.3.0"

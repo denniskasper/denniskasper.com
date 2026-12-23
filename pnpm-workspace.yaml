@@ -1,3 +1,7 @@
 allowBuilds:
   esbuild: true
   sharp: true
+# svgo (via astro) still pins versions with open advisories; remove once it updates them
+overrides:
+  svgo>css-select: ^7.0.0
+  svgo>css-what: ^8.1.0
